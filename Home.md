@@ -3,8 +3,8 @@
 
 ## Muslim Matrimony
 
-Login
+### Login
 
-Rejister
 
 Don't have an account
+### Rejister
